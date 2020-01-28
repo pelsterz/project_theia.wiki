@@ -7,7 +7,7 @@
 
 Reference: [Ros Melodic Morenia](https://http://wiki.ros.org/melodic#Platforms)
 
-###### Setup ROS Workspace
+### Setup ROS Workspace
 1. Create workspace directory
 2. Enter workspace directory
 3. Create `src` directory

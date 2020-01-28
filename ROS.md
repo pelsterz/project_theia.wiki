@@ -1,6 +1,6 @@
 ## Setup ROS on the Pi
 
-###### Install ROS Melodic
+### Install ROS Melodic
 1. Follow the install instructions found [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
    - Follow installation instructions 1.2 - 1.7
    - Install the ROS-Base configuration
@@ -16,7 +16,7 @@ Reference: [Ros Melodic Morenia](https://http://wiki.ros.org/melodic#Platforms)
 $ catkin_make
 ```
 
-###### I2C Through ROS
+### I2C Through ROS
 1. Download repository
 2. Run `catkin_make`
 3. Install the [arduino_client](/archive/arduino_client/arduino_client.iso) on the UNO

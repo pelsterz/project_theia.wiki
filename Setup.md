@@ -19,7 +19,7 @@ Reference: [SSH to RPi without a network connection?](https://raspberrypi.stacke
 
 ## Setup on Pi
 
-###### Setup for SSH
+### Setup for SSH
 1. Install Ubuntu 18.04 (Bionic) Server on Pi
    - Retrieve Ubuntu `.img` file for `armhf` from [here](https://wiki.ubuntu/com/ARM/RaspberryPi)
    - Follow the installation instructions found [here](https://www.raspberrypi.org/documentation/installation/installing-images/README.md)
@@ -32,7 +32,7 @@ Reference: [SSH to RPi without a network connection?](https://raspberrypi.stacke
 $ sudo apt install ssh
 ```
 
-###### Access Pi over Ethernet (SSH)
+### Access Pi over Ethernet (SSH)
 1. Run the command:
 ```
 $ sudo apt install net-tools
@@ -51,7 +51,7 @@ $ ssh ubuntu@[ip address]
    - username: ubuntu
    - password: [your password]
 
-###### Setup for I2C
+### Setup for I2C
 1. Install i2c-tools with:
 ```
 $ sudo apt-get install i2c-tools

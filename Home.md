@@ -1,4 +1,4 @@
-Welcome to the Underwater ROV Manipulator Project (aka Project Theia) Wiki!
+Welcome to Team 44's Underwater ROV Manipulator Project (aka Project Theia) Wiki!
 
 # [Setup](https://github.com/pelsterz/project_theia/wiki/Setup)
 Where instructions for setting up Ubuntu on the control station and putting Ubuntu on the Raspberry Pi can be found.

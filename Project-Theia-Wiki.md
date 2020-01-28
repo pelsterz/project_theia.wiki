@@ -1,1 +1,0 @@
-Here you will find the setup instructions for the Underwater ROV Manipulator Project (Team 44) (aka Project Theia).

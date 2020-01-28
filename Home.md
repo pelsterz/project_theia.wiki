@@ -1,1 +1,11 @@
-Welcome to the project_theia wiki!
+Welcome to the Underwater ROV Manipulator Project (aka Project Theia) Wiki!
+
+# Setup
+Where instructions for setting up Ubuntu on the control station and putting Ubuntu on the Raspberry Pi can be found.
+
+# Testing
+Where initial test scripts used for testing individual components of the ROV can be found.
+
+# ROS
+Where instructions for setting up ROS on the control station and the Raspberry Pi can be found.
+

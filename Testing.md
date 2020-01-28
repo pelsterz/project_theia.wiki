@@ -1,4 +1,4 @@
-###### Test I2C Connection
+### Test I2C Connection
 1. Wire the Raspberry Pi to the Arduino UNO
 ```
 RPI               Arduino (Uno/Duemillanove)

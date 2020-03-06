@@ -29,3 +29,17 @@ $ pip install smbus2
 ```
 roslaunch i2c_communication i2c_communication.launch
 ```
+
+### Troubleshooting
+If error when first running `catkin_make`:
+1. Go to `cd /opt/ros/melodic/share/catkin/cmake/tools/rt.cmake`
+2. Find:
+```
+if(NOT (APPLE OR WIN32 OR MINGW OR ANDROID)) 
+```
+3. Change to: 
+```
+if(NOT (APPLE OR WIN32 OR MINGW OR ANDROID OR UNIX))
+```
+
+Reference: [Catkin_make failure](https://github.com/ros-drivers/usb_cam/issues/89)

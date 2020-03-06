@@ -32,6 +32,13 @@ roslaunch i2c_communication i2c_communication.launch
 
 ### Troubleshooting
 If error when first running `catkin_make`:
+```
+CMake Error at /opt/ros/melodic/share/catkin/cmake/assert.cmake:20 (message):
+  
+
+  Assertion failed: file '/usr/lib/arm-linux-gnueabihf/librt.so' does not
+  exist.  Message: RT Library
+```
 1. Go to `cd /opt/ros/melodic/share/catkin/cmake/tools/rt.cmake`
 2. Find:
 ```
